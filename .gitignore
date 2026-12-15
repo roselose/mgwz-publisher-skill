@@ -1,0 +1,12 @@
+.env
+work-*/
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
